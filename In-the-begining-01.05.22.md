@@ -28,7 +28,7 @@ In the beginning, all the group members need to download the android studio - [a
 
 AIzaSyAa4eyxsXj4uUUVDi4OcA2T2xq5z1W6g6I
 
-### Very important principles -
+# Very important principles -
 
 Each member has to inform all the other group members - about what is he working on.
 
