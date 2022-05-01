@@ -28,7 +28,7 @@ In the beginning, all the group members need to download the android studio - [a
 
 ### Very important principles -
 
-Each member has to recognize all the other group members - what is he working on.
+Each member has to inform all the other group members - about what is he working on.
 
 All the codes have to be with comments and explanations - same for each commit to the git.
 
