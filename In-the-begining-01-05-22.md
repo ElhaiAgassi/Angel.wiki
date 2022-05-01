@@ -22,6 +22,10 @@ currently, it just needs to look nice and with an easy interaction way.
 
 In the beginning, all the group members need to download the android studio - [android studio](https://developer.android.com/studio)
 
+תקייה apps > תקיה manifest > קובץ AndriodManifest.xml
+
+שורה 26 איפה שכתוב MAPS_KEY_API
+
 ### Very important principles -
 
 Each member has to recognize all the other group members - what is he working on.
